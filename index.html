@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Project Reads Science IV - Quarter 4</title>
+<style>
+body { font-family: Arial; margin: 0; padding: 0; background: #f9f9f9; }
+.center-screen {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  text-align: center;
+}
+h1 { font-size: 70px; color: #2c3e50; margin-bottom: 40px; }
+button.play-now {
+  background-color: #5dade2; /* light blue */
+  color: white;
+  font-size: 28px;
+  padding: 20px 60px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+}
+button { margin: 5px 5px 15px 0; padding: 12px 25px; font-size: 20px; cursor: pointer; }
+body.week-content { padding: 20px; max-width: 900px; margin: auto; }
+h2 { color: #2c3e50; font-size: 28px; margin-top: 40px; }
+h3 { font-size: 24px; }
+p.story { text-align: justify; font-size: 20px; line-height: 1.6; background-color: #dfffd6; padding: 15px; border-radius: 8px; }
+.feedback { font-weight: bold; margin-bottom: 20px; font-size: 20px; }
+.score { font-weight: bold; font-size: 22px; margin: 20px 0; }
+.week { display: none; }
+</style>
+</head>
+<body>
+
+<!-- START SCREEN -->
+<div id="startScreen" class="center-screen">
+  <h1>Project Reads Science IV - Quarter 4</h1>
+  <button class="play-now" onclick="startGame()">Play Now</button>
+</div>
+
+<!-- GAME CONTENT -->
+<div id="gameContent" class="week-content" style="display:none;">
+
+  <!-- WEEK 1 -->
+  <div class="week" id="week1">
+    <h2>Week 1: Different Types of Soil and its Importance to Plant Growth</h2>
+    <p class="story">Soil is a vital component of our ecosystem, supporting plant growth, biodiversity and ecological balance. The different types of soil are as follows: loamy soil, which has the perfect balance of sand, silt and clay; sandy soil, which has a high sand content; clay soil, which has a high clay content; and organic soil, which has a high organic matter content and supports beneficial microorganisms.</p>
+    <p class="story">Soil type matters because it affects nutrient availability, drainage, root development, and supports microorganisms.</p>
+
+    <h3>Question 1: What is the primary function of soil in plant growth?</h3>
+    <button onclick="checkAnswer(1,'A')">A. To filter sunlight</button>
+    <button onclick="checkAnswer(1,'B')">B. To produce oxygen</button>
+    <button onclick="checkAnswer(1,'C')">C. To provide physical support</button>
+    <button onclick="checkAnswer(1,'D')">D. To regulate water and nutrient supply</button>
+    <p class="feedback" id="feedback1"></p>
+
+    <h3>Question 2: Which soil type is characterized by high clay content and water retention?</h3>
+    <button onclick="checkAnswer(2,'A')">A. Clay</button>
+    <button onclick="checkAnswer(2,'B')">B. Silty</button>
+    <button onclick="checkAnswer(2,'C')">C. Sandy</button>
+    <button onclick="checkAnswer(2,'D')">D. Loamy</button>
+    <p class="feedback" id="feedback2"></p>
+
+    <h3>Question 3: What is the significance of loamy soil?</h3>
+    <button onclick="checkAnswer(3,'A')">A. Acidic pH</button>
+    <button onclick="checkAnswer(3,'B')">B. High water retention</button>
+    <button onclick="checkAnswer(3,'C')">C. Low nutrient content</button>
+    <button onclick="checkAnswer(3,'D')">D. Ideal balance of clay, silt and sand</button>
+    <p class="feedback" id="feedback3"></p>
+
+    <h3>Question 4: Which of the following is NOT a benefit of organic soil?</h3>
+    <button onclick="checkAnswer(4,'A')">A. Reduced fertility</button>
+    <button onclick="checkAnswer(4,'B')">B. Improved nutrient cycling</button>
+    <button onclick="checkAnswer(4,'C')">C. Increased water retention</button>
+    <button onclick="checkAnswer(4,'D')">D. Enhanced microorganism activity</button>
+    <p class="feedback" id="feedback4"></p>
+
+    <h3>Question 5: What is the consequence of soil erosion?</h3>
+    <button onclick="checkAnswer(5,'A')">A. Increased crop yields</button>
+    <button onclick="checkAnswer(5,'B')">B. Improved soil fertility</button>
+    <button onclick="checkAnswer(5,'C')">C. Reduced water retention</button>
+    <button onclick="checkAnswer(5,'D')">D. Loss of nutrient-rich topsoil</button>
+    <p class="feedback" id="feedback5"></p>
+
+    <div class="score" id="score1" style="display:none;"></div>
+    <button id="retry1" style="display:none;" onclick="resetWeek(1)">Answer Again</button>
+    <button id="next1" style="display:none;" onclick="showWeek(2)">Continue to Week 2</button>
+  </div>
+
+  <!-- WEEK 2 -->
+  <div class="week" id="week2">
+    <h2>Week 2: The Journey of Water</h2>
+    <p class="story">Once upon a time, in a small village nestled between two great mountains, there lived a droplet of water named Watty. Watty’s journey began high up in the mountains, where she was born from the melting snow. As she flowed down the mountain, Watty met various creatures who relied on her for survival. She quenched the thirst of a bird, helped a fish swim, and irrigated crops.</p>
+    <p class="story">Watty realized the importance of water for drinking, agriculture, ecosystems, energy, industry, hygiene, and recreation. She also learned the importance of conservation, protecting water sources, reducing pollution, and promoting sustainable practices. Watty continued her journey, evaporating into the air, forming clouds, and returning as precipitation.</p>
+
+    <h3>Question 1: Where does the journey of water typically begin?</h3>
+    <button onclick="checkAnswer(6,'A')">A. Lakes</button>
+    <button onclick="checkAnswer(6,'B')">B. Ocean</button>
+    <button onclick="checkAnswer(6,'C')">C. Rivers</button>
+    <button onclick="checkAnswer(6,'D')">D. Mountain</button>
+    <p class="feedback" id="feedback6"></p>
+
+    <h3>Question 2: Which of the following is NOT a use of water?</h3>
+    <button onclick="checkAnswer(7,'A')">A. Drinking</button>
+    <button onclick="checkAnswer(7,'B')">B. Irrigation</button>
+    <button onclick="checkAnswer(7,'C')">C. Energy generation</button>
+    <button onclick="checkAnswer(7,'D')">D. Mineral extraction</button>
+    <p class="feedback" id="feedback7"></p>
+
+    <h3>Question 3: Which process helps water move from the earth to the atmosphere?</h3>
+    <button onclick="checkAnswer(8,'A')">A. Runoff</button>
+    <button onclick="checkAnswer(8,'B')">B. Evaporation</button>
+    <button onclick="checkAnswer(8,'C')">C. Precipitation</button>
+    <button onclick="checkAnswer(8,'D')">D. Condensation</button>
+    <p class="feedback" id="feedback8"></p>
+
+    <h3>Question 4: Which one is NOT an importance of water conservation?</h3>
+    <button onclick="checkAnswer(9,'A')">A. Reducing pollution</button>
+    <button onclick="checkAnswer(9,'B')">B. Sustainable practices</button>
+    <button onclick="checkAnswer(9,'C')">C. Protecting water sources</button>
+    <button onclick="checkAnswer(9,'D')">D. Let the pipelines of water have leaks</button>
+    <p class="feedback" id="feedback9"></p>
+
+    <h3>Question 5: When does evaporation take place?</h3>
+    <button onclick="checkAnswer(10,'A')">A. When water is frozen</button>
+    <button onclick="checkAnswer(10,'B')">B. When water is heated</button>
+    <button onclick="checkAnswer(10,'C')">C. When water is cooled</button>
+    <button onclick="checkAnswer(10,'D')">D. When water is filtered</button>
+    <p class="feedback" id="feedback10"></p>
+
+    <div class="score" id="score2" style="display:none;"></div>
+    <button id="retry2" style="display:none;" onclick="resetWeek(2)">Answer Again</button>
+    <button id="next2" style="display:none;" onclick="showWeek(3)">Continue to Week 3</button>
+  </div>
+
+  <!-- WEEK 3 -->
+  <div class="week" id="week3">
+    <h2>Week 3: What is Weather and Its Characteristics</h2>
+    <p class="story">Weather refers to the temporary and localized conditions of the atmosphere at a specific place and time, including temperature, humidity, cloudiness, wind, and precipitation. It can range from sunny and clear to cloudy and rainy or extreme conditions. High-pressure systems have clear skies, while low-pressure systems bring clouds and precipitation.</p>
+
+    <h3>Question 1: Which weather element measures atmospheric moisture?</h3>
+    <button onclick="checkAnswer(11,'A')">A. Wind</button>
+    <button onclick="checkAnswer(11,'B')">B. Humidity</button>
+    <button onclick="checkAnswer(11,'C')">C. Cloudiness</button>
+    <button onclick="checkAnswer(11,'D')">D. Temperature</button>
+    <p class="feedback" id="feedback11"></p>
+
+    <h3>Question 2: What type of cloud is associated with fair weather?</h3>
+    <button onclick="checkAnswer(12,'A')">A. Cirrus</button>
+    <button onclick="checkAnswer(12,'B')">B. Nimbus</button>
+    <button onclick="checkAnswer(12,'C')">C. Stratus</button>
+    <button onclick="checkAnswer(12,'D')">D. Cumulus</button>
+    <p class="feedback" id="feedback12"></p>
+
+    <h3>Question 3: What measures wind speed?</h3>
+    <button onclick="checkAnswer(13,'A')">A. Barometer</button>
+    <button onclick="checkAnswer(13,'B')">B. Hygrometer</button>
+    <button onclick="checkAnswer(13,'C')">C. Anemometer</button>
+    <button onclick="checkAnswer(13,'D')">D. Thermometer</button>
+    <p class="feedback" id="feedback13"></p>
+
+    <h3>Question 4: Which weather element influences precipitation?</h3>
+    <button onclick="checkAnswer(14,'A')">A. Humidity</button>
+    <button onclick="checkAnswer(14,'B')">B. Cloudiness</button>
+    <button onclick="checkAnswer(14,'C')">C. Temperature</button>
+    <button onclick="checkAnswer(14,'D')">D. All of the above</button>
+    <p class="feedback" id="feedback14"></p>
+
+    <h3>Question 5: Which atmospheric pressure system brings fair weather?</h3>
+    <button onclick="checkAnswer(15,'A')">A. Cold front</button>
+    <button onclick="checkAnswer(15,'B')">B. Low-pressure</button>
+    <button onclick="checkAnswer(15,'C')">C. High-pressure</button>
+    <button onclick="checkAnswer(15,'D')">D. Stationary front</button>
+    <p class="feedback" id="feedback15"></p>
+
+    <div class="score" id="score3" style="display:none;"></div>
+    <button id="retry3" style="display:none;" onclick="resetWeek(3)">Answer Again</button>
+    <p style="font-size:22px; font-weight:bold; margin-top:20px;">🎉 You have completed all weeks!</p>
+  </div>
+
+</div>
+
+<script>
+// Correct answers
+const answers = {
+1:'D',2:'A',3:'D',4:'A',5:'D',
+6:'D',7:'D',8:'B',9:'D',10:'B',
+11:'B',12:'D',13:'C',14:'D',15:'C'
+};
+
+let userAnswers = {};
+
+function startGame(){
+  document.getElementById('startScreen').style.display='none';
+  document.getElementById('gameContent').style.display='block';
+  showWeek(1);
+}
+
+// Speech feedback
+function speak(text){
+  if('speechSynthesis' in window){
+    const msg = new SpeechSynthesisUtterance(text);
+    msg.rate = 1;
+    window.speechSynthesis.speak(msg);
+  }
+}
+
+function checkAnswer(qNum, choice){
+  userAnswers[qNum] = choice;
+  const fb = document.getElementById('feedback'+qNum);
+  if(choice === answers[qNum]){
+    fb.textContent = '✅ Correct!';
+    fb.style.color = 'green';
+    speak('Correct!');
+  } else {
+    fb.textContent = '❌ Try again!';
+    fb.style.color = 'red';
+    speak('Try again!');
+  }
+  checkWeekCompletion(qNum);
+}
+
+function checkWeekCompletion(qNum){
+  let week;
+  if(qNum<=5) week=1;
+  else if(qNum<=10) week=2;
+  else week=3;
+
+  let start=(week-1)*5+1;
+  let end=week*5;
+  let completed = true;
+  for(let i=start;i<=end;i++){
+    if(!userAnswers[i]) completed=false;
+  }
+
+  if(completed){
+    let score=0;
+    for(let i=start;i<=end;i++){
+      if(userAnswers[i]===answers[i]) score++;
+    }
+    document.getElementById('score'+week).style.display='block';
+    document.getElementById('score'+week).textContent = `You got ${score}/5 correct!`;
+    document.getElementById('retry'+week).style.display='inline-block';
+    if(week<3) document.getElementById('next'+week).style.display='inline-block';
+  }
+}
+
+function resetWeek(week){
+  let start=(week-1)*5+1;
+  let end=week*5;
+  for(let i=start;i<=end;i++){
+    document.getElementById('feedback'+i).textContent='';
+    delete userAnswers[i];
+  }
+  document.getElementById('score'+week).style.display='none';
+  document.getElementById('retry'+week).style.display='none';
+  if(week<3) document.getElementById('next'+week).style.display='none';
+}
+
+function showWeek(week){
+  for(let i=1;i<=3;i++){
+    document.getElementById('week'+i).style.display='none';
+  }
+  document.getElementById('week'+week).style.display='block';
+}
+</script>
+
+</body>
+</html>
